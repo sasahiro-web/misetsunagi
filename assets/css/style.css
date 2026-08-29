@@ -549,6 +549,57 @@ a { color: inherit; }
   color: var(--sea-deep);
 }
 
+/* ---------- Before / After の実例（リッチメニュー実績） ----------
+   Before / Afterが主役。ここは理解を深める補足なので、
+   カードで囲まず、余白と細い区切り線だけで控えめに置く。 */
+
+.proof {
+  margin-top: 46px;
+  padding-top: 40px;
+  border-top: 1px solid var(--line);
+}
+
+.proof-intro {
+  font-size: 14px; color: var(--ink-faint); line-height: 1.8;
+  margin-bottom: 34px;
+}
+
+.proof-item + .proof-item {
+  margin-top: 44px;
+  padding-top: 40px;
+  border-top: 1px solid var(--line);
+}
+
+.proof-label {
+  font-size: 12.5px; font-weight: 700; letter-spacing: .06em;
+  color: var(--sea);
+  margin-bottom: 8px;
+}
+
+.proof-title {
+  font-size: clamp(17px, 4.3vw, 21px);
+  line-height: 1.6;
+  margin-bottom: 14px;
+}
+
+.proof-text {
+  font-size: 14.5px; color: var(--ink-soft); line-height: 1.9;
+}
+.proof-text + .proof-text { margin-top: 12px; }
+
+.proof-figure { margin-top: 20px; }
+.proof-figure img {
+  width: 100%;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+}
+.proof-figure figcaption {
+  font-size: 12.5px; color: var(--ink-faint);
+  margin-top: 10px;
+}
+
+.br-sp { display: none; }
+
 /* ---------- contact ---------- */
 
 .section-contact {
@@ -795,6 +846,16 @@ input[aria-invalid="true"] { border-color: #c0523a; background: #fdf4f1; }
   .section-title { margin-bottom: 44px; }
 
   .sticky-cta { display: none; }
+  .proof { margin-top: 60px; padding-top: 52px; }
+  .proof-item + .proof-item { margin-top: 56px; padding-top: 52px; }
+  .proof-item {
+    display: grid;
+    grid-template-columns: 1fr 1.05fr;
+    gap: 40px;
+    align-items: center;
+  }
+  .proof-figure { margin-top: 0; }
+
 }
 
 @media (prefers-reduced-motion: reduce) {
