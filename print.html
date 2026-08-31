@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>みせつなぎ｜配布資料（印刷用）</title>
+<meta name="description" content="伊東市の店舗向け Web・LINE導線改善サービス「みせつなぎ」の配布用資料（A4印刷）。">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2312656f'/%3E%3Cpath d='M8 20.5c3-6 4.5-6 6.2-6 2 0 2.4 3 4.2 3 1.6 0 3-2 5.6-6.5' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* =========================================================
+   みせつなぎ — 配布資料（A4印刷用）
+   紙で読むための組み方。画面では A4 のあたりが見えるように
+   白い紙を並べて表示し、印刷するとそのまま出る。
+   ========================================================= */
+
+:root{
+  --ink:#1b262e;
+  --ink-soft:#4a5a66;
+  --ink-faint:#6b7780;
+  --sea:#0f5a64;
+  --sea-tint:#eaf2f2;
+  --sand:#b06a3f;
+  --sand-tint:#fdf2ea;
+  --line:#c8d0d5;
+  --line-soft:#e3e7ea;
+  --font-body:"Noto Sans JP",-apple-system,"Hiragino Sans","Yu Gothic",Meiryo,sans-serif;
+  --font-display:"Zen Kaku Gothic New","Noto Sans JP",-apple-system,"Hiragino Sans","Yu Gothic",Meiryo,sans-serif;
+}
+
+*,*::before,*::after{box-sizing:border-box;}
+
+body{
+  margin:0;
+  background:#8d959b;
+  font-family:var(--font-body);
+  color:var(--ink);
+  font-size:10pt;
+  line-height:1.68;
+  font-feature-settings:"palt" 1;
+  -webkit-print-color-adjust:exact;
+  print-color-adjust:exact;
+}
+
+h1,h2,h3,h4{font-family:var(--font-display);margin:0;line-height:1.4;}
+p,ul,ol,figure{margin:0;}
+ul,ol{padding:0;list-style:none;}
+img{display:block;max-width:100%;}
+
+/* ---- A4の紙 ---- */
+.sheet{
+  width:210mm;
+  min-height:297mm;
+  padding:13mm 15mm 12mm;
+  margin:0 auto 8mm;
+  background:#fff;
+  position:relative;
+  display:flex;
+  flex-direction:column;
+}
+
+/* ---- 画面用の操作バー（印刷では消える） ---- */
+.toolbar{
+  position:sticky;top:0;z-index:10;
+  background:#20272c;color:#fff;
+  padding:10px 16px;
+  display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+  font-size:13px;
+}
+.toolbar strong{font-family:var(--font-display);}
+.toolbar button{
+  font-family:var(--font-display);font-weight:700;font-size:13px;
+  background:#12656f;color:#fff;border:0;border-radius:999px;
+  padding:8px 20px;cursor:pointer;
+}
+.toolbar button:hover{background:#0d4b53;}
+.toolbar span{color:#aab4bb;}
+
+/* ---- 表紙ヘッダー ---- */
+.doc-head{
+  display:flex;justify-content:space-between;align-items:flex-start;gap:14mm;
+  padding-bottom:5mm;border-bottom:2.5pt solid var(--sea);
+}
+.doc-title{
+  font-size:21pt;font-weight:700;letter-spacing:.04em;color:var(--sea);
+  margin-bottom:3mm;
+}
+.doc-lead{font-size:12pt;font-weight:700;line-height:1.55;margin-bottom:3mm;}
+.doc-meta{font-size:9pt;color:var(--ink-faint);line-height:1.85;}
+
+.qr-box{flex:none;text-align:center;width:29mm;}
+.qr-box svg{width:26mm;height:26mm;margin:0 auto 1.5mm;}
+.qr-box .qr-cap{font-size:7pt;color:var(--ink-faint);line-height:1.45;}
+
+/* ---- 見出し ---- */
+.sec{margin-top:5mm;break-inside:avoid;}
+.sec-h{
+  font-size:13pt;font-weight:700;color:var(--sea);
+  padding-bottom:1.8mm;margin-bottom:4mm;
+  border-bottom:1pt solid var(--line);
+  display:flex;align-items:baseline;gap:3mm;
+}
+.sec-h .num{
+  font-size:8.5pt;letter-spacing:.1em;color:#fff;background:var(--sea);
+  border-radius:2mm;padding:.6mm 2.4mm;flex:none;
+}
+.sec-sub{font-size:11pt;font-weight:700;line-height:1.55;margin-bottom:3mm;}
+.txt{font-size:10pt;color:var(--ink-soft);margin-bottom:2.5mm;}
+.txt strong{color:var(--ink);}
+.txt:last-child{margin-bottom:0;}
+
+/* ---- 悩みリスト ---- */
+.pains{display:grid;grid-template-columns:1fr 1fr;gap:2.5mm 5mm;}
+.pain{
+  border:.8pt solid var(--line-soft);border-radius:2mm;
+  padding:2.4mm 3mm;break-inside:avoid;
+}
+.pain b{display:block;font-family:var(--font-display);font-size:9.8pt;margin-bottom:1mm;}
+.pain span{font-size:8.8pt;color:var(--ink-soft);line-height:1.65;}
+
+/* ---- 導線フロー ---- */
+.flow{display:flex;align-items:stretch;gap:0;margin:3mm 0;}
+.flow li{
+  flex:1;text-align:center;
+  border:.8pt solid var(--line);border-radius:2mm;
+  padding:3mm 2mm;
+  font-family:var(--font-display);font-size:9.2pt;font-weight:500;line-height:1.45;
+  display:flex;flex-direction:column;justify-content:center;
+}
+.flow li .tag{
+  display:block;font-family:var(--font-body);
+  font-size:7pt;font-weight:700;letter-spacing:.05em;
+  color:var(--sea);margin-bottom:1.2mm;
+}
+.flow li.goal{background:var(--sea);border-color:var(--sea);color:#fff;font-weight:700;}
+.flow li.goal .tag{color:#cfe4e6;}
+.flow .arw{
+  flex:none;width:6mm;display:flex;align-items:center;justify-content:center;
+  color:var(--ink-faint);font-size:10pt;
+}
+
+/* ---- できること 3列 ---- */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;}
+.svc-item{border:.8pt solid var(--line-soft);border-radius:2mm;padding:3.2mm;break-inside:avoid;}
+.svc-item h4{
+  font-size:10.5pt;color:var(--sea);
+  padding-bottom:1.5mm;margin-bottom:2mm;border-bottom:1pt solid var(--sea-tint);
+}
+.svc-item p{font-size:8.8pt;color:var(--ink-soft);line-height:1.7;}
+.chips{display:flex;flex-wrap:wrap;gap:1.2mm;margin-top:2.5mm;}
+.chips li{
+  font-size:7.6pt;color:var(--ink-soft);
+  border:.7pt solid var(--line-soft);border-radius:999px;padding:.6mm 2mm;
+}
+
+/* ---- Before / After ---- */
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-bottom:4mm;break-inside:avoid;}
+.ba-case{
+  font-size:8.6pt;font-weight:700;color:var(--ink-faint);
+  margin-bottom:2mm;letter-spacing:.03em;
+}
+.ba-col{border:.8pt solid var(--line-soft);border-radius:2mm;padding:3.5mm;}
+.ba-col.after{border:1.4pt solid var(--sea);}
+.ba-lbl{
+  display:inline-block;font-family:var(--font-display);
+  font-size:7.6pt;font-weight:700;letter-spacing:.1em;
+  border-radius:999px;padding:.5mm 2.6mm;margin-bottom:2.5mm;
+}
+.ba-col.before .ba-lbl{background:#eceeef;color:var(--ink-faint);}
+.ba-col.after .ba-lbl{background:var(--sea);color:#fff;}
+.steps li{
+  text-align:center;background:#f4f6f7;border-radius:1.5mm;
+  padding:1.8mm 2mm;font-size:8.8pt;line-height:1.4;
+}
+.steps li + li{margin-top:1mm;}
+.steps li.stop{background:var(--sand-tint);color:#8a4f2c;font-size:8.4pt;}
+.steps li.menu{background:var(--sea-tint);display:flex;flex-wrap:wrap;justify-content:center;gap:1mm;}
+.steps li.menu i{
+  font-style:normal;background:#fff;border-radius:1mm;
+  padding:.8mm 1.8mm;font-size:7.6pt;font-weight:700;color:var(--sea);
+}
+.steps li:last-child{font-weight:700;}
+.ba-col.after .steps li:last-child{background:var(--sea);color:#fff;}
+
+/* ---- 実績（リッチメニュー） ---- */
+.works{display:grid;gap:7mm;}
+.work img{margin:0 auto;max-width:117mm;}
+.work{break-inside:avoid;}
+.work-lbl{font-size:8.6pt;font-weight:700;color:var(--sea);margin-bottom:1mm;}
+.work h4{font-size:11.5pt;margin-bottom:2mm;line-height:1.45;}
+.work p{font-size:9.4pt;color:var(--ink-soft);line-height:1.7;margin-bottom:2.5mm;}
+.work img{width:100%;border:.8pt solid var(--line);border-radius:1.5mm;}
+.work figcaption{font-size:8.2pt;color:var(--ink-faint);margin-top:1.5mm;text-align:center;}
+
+/* ---- 自己紹介 ---- */
+.me{display:grid;grid-template-columns:1.25fr 1fr;gap:5mm;align-items:start;}
+.me-photos{display:grid;grid-template-columns:1fr 1fr;gap:1.6mm;}
+.me-photos img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:1.5mm;}
+.does{display:grid;grid-template-columns:1fr 1fr;gap:.8mm 3mm;margin:2.5mm 0;}
+.does li{font-size:8.8pt;color:var(--ink-soft);padding-left:4mm;position:relative;}
+.does li::before{content:"✓";position:absolute;left:0;color:var(--sea);font-weight:700;}
+
+.quote{
+  border-top:1pt solid var(--line);border-bottom:1pt solid var(--line);
+  padding:2.6mm 0;margin:3mm 0;
+  font-family:var(--font-display);font-size:10.8pt;font-weight:700;
+  line-height:1.6;text-align:center;
+}
+
+/* ---- おすすめ ---- */
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:0.7mm 6mm;}
+.fit li{font-size:9.2pt;color:var(--ink-soft);padding-left:4.5mm;position:relative;}
+.fit li::before{
+  content:"";position:absolute;left:0;top:2.1mm;
+  width:1.8mm;height:1.8mm;border-radius:50%;background:var(--sea);
+}
+
+/* ---- 連絡先 ---- */
+.contact{
+  margin-top:auto;
+  border:1.4pt solid var(--sea);border-radius:3mm;
+  padding:4.5mm;
+  display:flex;justify-content:space-between;align-items:center;gap:6mm;
+  break-inside:avoid;
+}
+.contact h3{font-size:13pt;color:var(--sea);margin-bottom:2.5mm;}
+.contact p{font-size:9.5pt;color:var(--ink-soft);line-height:1.75;}
+.contact .url{
+  font-family:var(--font-display);font-weight:700;font-size:11pt;
+  color:var(--ink);margin-top:3mm;word-break:break-all;
+}
+.contact .qr-box{width:32mm;}
+.contact .qr-box svg{width:30mm;height:30mm;}
+
+/* ---- フッター ---- */
+.foot{
+  margin-top:4mm;padding-top:2.2mm;border-top:.8pt solid var(--line-soft);
+  display:flex;justify-content:space-between;
+  font-size:8pt;color:var(--ink-faint);
+}
+
+/* ---- 印刷 ---- */
+@page{size:A4 portrait;margin:0;}
+
+@media print{
+  body{background:#fff;}
+  .toolbar{display:none;}
+  .sheet{
+    width:auto;min-height:0;margin:0;
+    padding:14mm 15mm;
+    box-shadow:none;
+    break-after:page;
+  }
+  .sheet:last-child{break-after:auto;}
+}
+
+@media screen{
+  .sheet{box-shadow:0 2px 14px rgba(0,0,0,.3);}
+  body{padding:8mm 0;}
+}
+</style>
+</head>
+<body>
+
+<div class="toolbar">
+  <strong>みせつなぎ 配布資料</strong>
+  <span>A4・4ページ／このまま印刷できます</span>
+  <button type="button" onclick="window.print()">印刷する</button>
+  <span>PDFにする場合は、印刷画面の「送信先」で「PDFに保存」を選んでください。</span>
+</div>
+
+
+<section class="sheet">
+
+  <header class="doc-head">
+    <div>
+      <p class="doc-title">みせつなぎ</p>
+      <p class="doc-lead">伊東のお店の「もったいない」を、<br>予約・販売につなげます。</p>
+      <p class="doc-meta">
+        伊東市の店舗・個人事業主向け　Web・LINE導線改善<br>
+        運営：佐々木ひろこ／対応エリア：伊東市を中心に
+      </p>
+    </div>
+    <div class="qr-box">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37 37" class="qr" aria-hidden="true"><path class="qrline" stroke="#000" d="M2 2.5h7m6 0h1m2 0h1m1 0h1m2 0h2m3 0h7m-33 1h1m5 0h1m1 0h3m3 0h4m1 0h3m2 0h1m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m3 0h2m1 0h1m3 0h2m1 0h2m2 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m2 0h1m1 0h3m2 0h3m1 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m3 0h2m1 0h3m1 0h1m1 0h1m3 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m6 0h1m8 0h3m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h1m2 0h1m1 0h1m1 0h1m3 0h2m1 0h1m-22 1h1m1 0h4m1 0h1m1 0h1m1 0h1m3 0h2m1 0h1m4 0h3m1 0h2m1 0h1m-31 1h1m5 0h2m4 0h1m2 0h1m1 0h3m2 0h1m4 0h4m-31 1h2m1 0h3m6 0h3m1 0h2m1 0h4m1 0h1m2 0h5m-29 1h1m3 0h1m3 0h1m1 0h1m2 0h1m1 0h1m3 0h5m2 0h1m-31 1h3m3 0h2m1 0h1m1 0h1m3 0h1m1 0h4m2 0h1m2 0h2m3 0h1m-32 1h1m3 0h1m2 0h2m1 0h1m3 0h3m2 0h2m2 0h1m1 0h1m3 0h2m-31 1h1m1 0h1m1 0h5m1 0h6m1 0h4m1 0h1m3 0h1m2 0h2m-29 1h2m1 0h1m1 0h1m8 0h1m2 0h1m2 0h1m2 0h1m1 0h1m1 0h2m1 0h1m-32 1h3m1 0h3m1 0h1m1 0h1m1 0h2m1 0h2m1 0h2m1 0h8m-28 1h2m1 0h1m2 0h1m4 0h1m1 0h1m1 0h1m1 0h4m2 0h2m1 0h1m1 0h1m1 0h1m-32 1h2m2 0h2m1 0h1m1 0h2m1 0h1m2 0h1m1 0h2m3 0h1m3 0h1m1 0h2m1 0h1m-32 1h1m1 0h1m1 0h1m1 0h3m2 0h1m3 0h1m2 0h1m3 0h2m1 0h1m1 0h5m-30 1h1m1 0h3m2 0h5m2 0h3m4 0h1m2 0h1m1 0h1m-30 1h2m3 0h1m5 0h3m4 0h6m3 0h2m1 0h1m-31 1h1m1 0h1m3 0h3m3 0h2m1 0h2m5 0h2m2 0h1m2 0h1m1 0h2m-33 1h1m2 0h1m1 0h1m2 0h2m1 0h1m1 0h1m1 0h1m2 0h1m5 0h3m2 0h4m-33 1h3m2 0h3m1 0h4m2 0h2m3 0h1m1 0h8m1 0h1m-24 1h1m1 0h1m2 0h1m2 0h3m4 0h2m3 0h1m1 0h1m-31 1h7m2 0h1m1 0h5m1 0h1m1 0h6m1 0h1m1 0h1m1 0h1m-31 1h1m5 0h1m1 0h3m6 0h1m1 0h1m3 0h2m3 0h5m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h2m8 0h1m1 0h7m-29 1h1m1 0h3m1 0h1m1 0h2m2 0h1m3 0h7m1 0h2m1 0h1m4 0h1m-33 1h1m1 0h3m1 0h1m3 0h3m6 0h1m1 0h1m1 0h3m1 0h3m1 0h2m-33 1h1m5 0h1m1 0h2m1 0h1m1 0h2m3 0h1m3 0h2m1 0h1m1 0h6m-33 1h7m3 0h1m1 0h1m1 0h1m4 0h2m2 0h2m2 0h2"/></svg>
+      <p class="qr-cap">スマホで<br>読み取れます</p>
+    </div>
+  </header>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="num">01</span>こんなお悩みはありませんか？</h2>
+    <p class="sec-sub">見つけてもらえているのに、その先につながっていない。</p>
+    <ul class="pains">
+      <li class="pain"><b>Instagramはやっているけど、予約は電話やDM</b><span>「予約したい」と思ったお客さんに、もう一手間かけてもらっていませんか？</span></li>
+      <li class="pain"><b>LINE公式を作ったけど、活用できていない</b><span>せっかく登録してもらったLINEが、「友だち追加して終わり」になっていませんか？</span></li>
+      <li class="pain"><b>メニューや料金を、毎回DMで説明している</b><span>よく聞かれる質問やメニューを、お客さん自身で確認できるようにできます。</span></li>
+      <li class="pain"><b>Googleマップから来た人を予約につなげたい</b><span>お店を知ってもらったあと、「予約する」までの道をわかりやすくします。</span></li>
+      <li class="pain"><b>商品をネットでも販売したい</b><span>「興味を持ってもらう」から「購入する」までの導線を整えます。</span></li>
+    </ul>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="num">02</span>私がやっていること</h2>
+    <p class="sec-sub">伊東市で自分のお店を運営しながら、地域のお店の「予約・販売までの導線」を整えています。</p>
+    <p class="txt">WebサイトやLINE公式を使って、<strong>お客さんがお店を知ってから、予約・購入まで迷わず進める仕組み</strong>をつくります。</p>
+
+    <ol class="flow">
+      <li><span class="tag">きっかけ</span>Instagram<br>Googleマップ</li>
+      <li class="arw">▶</li>
+      <li><span class="tag">受け皿</span>Webサイト<br>LINE公式</li>
+      <li class="arw">▶</li>
+      <li><span class="tag">確認</span>メニュー・料金<br>商品を見る</li>
+      <li class="arw">▶</li>
+      <li class="goal"><span class="tag">ゴール</span>予約する<br>購入する</li>
+    </ol>
+
+    <p class="quote">「とりあえずホームページを作りましょう」<br>という提案はしません。</p>
+    <p class="txt">お店によって必要なものは違うからです。ホームページが必要な場合もあれば、LINEを整えるだけで十分な場合もあります。今あるものを見ながら、必要なところだけを一緒に整えます。</p>
+  </section>
+
+  <div class="foot">
+    <span>みせつなぎ｜伊東市の店舗向け Web・LINE導線改善</span>
+    <span>1 / 4</span>
+  </div>
+</section>
+
+<section class="sheet">
+
+  <section class="sec" style="margin-top:0;">
+    <h2 class="sec-h"><span class="num">03</span>できること</h2>
+    <div class="svc">
+      <div class="svc-item">
+        <h4>Webサイト</h4>
+        <p>お店の情報をわかりやすくまとめ、予約・問い合わせ・購入につながるWebサイトをつくります。</p>
+        <ul class="chips">
+          <li>店舗紹介</li><li>メニュー・料金</li><li>商品紹介</li><li>アクセス</li>
+          <li>営業時間</li><li>予約ボタン</li><li>問い合わせ</li>
+        </ul>
+      </div>
+      <div class="svc-item">
+        <h4>LINE公式</h4>
+        <p>「友だち追加して終わり」にせず、お客さんが必要な情報へすぐ進めるようにします。</p>
+        <ul class="chips">
+          <li>予約する</li><li>メニューを見る</li><li>商品を見る</li>
+          <li>アクセス</li><li>お問い合わせ</li><li>営業時間</li>
+        </ul>
+      </div>
+      <div class="svc-item">
+        <h4>予約・販売導線</h4>
+        <p>今あるInstagramやGoogleマップを活かしながら、「見る → 興味を持つ → 予約する / 買う」までの流れを整えます。新しいものを増やすより、今あるものをつなげることを大切にしています。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="num">04</span>たとえば、こんなふうに変えられます</h2>
+    <p class="sec-sub">遠回りを、まっすぐにする。</p>
+
+    <p class="ba-case">ケース1｜予約したいお客さん</p>
+    <div class="ba">
+      <div class="ba-col before">
+        <span class="ba-lbl">Before</span>
+        <ul class="steps">
+          <li>Instagram</li>
+          <li class="stop">「ご予約はお電話ください」</li>
+          <li>電話</li>
+          <li>予約</li>
+        </ul>
+      </div>
+      <div class="ba-col after">
+        <span class="ba-lbl">After</span>
+        <ul class="steps">
+          <li>Instagram</li>
+          <li>LINE公式</li>
+          <li class="menu"><i>予約する</i><i>メニューを見る</i><i>アクセス</i></li>
+          <li>予約</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="ba-case">ケース2｜商品が気になったお客さん</p>
+    <div class="ba">
+      <div class="ba-col before">
+        <span class="ba-lbl">Before</span>
+        <ul class="steps">
+          <li>Instagram</li>
+          <li class="stop">「商品についてはDMください」</li>
+          <li>DMで質問</li>
+          <li>商品説明</li>
+          <li>購入</li>
+        </ul>
+      </div>
+      <div class="ba-col after">
+        <span class="ba-lbl">After</span>
+        <ul class="steps">
+          <li>Instagram</li>
+          <li>Webサイト / LINE</li>
+          <li>商品を見る</li>
+          <li>購入する</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="quote">お店に合わせて、必要な導線だけを設計します。</p>
+  </section>
+
+  <div class="foot">
+    <span>みせつなぎ｜伊東市の店舗向け Web・LINE導線改善</span>
+    <span>2 / 4</span>
+  </div>
+</section>
+
+<section class="sheet">
+
+  <section class="sec" style="margin-top:0;">
+    <h2 class="sec-h"><span class="num">05</span>実際につくっているもの</h2>
+    <div class="works">
+      <figure class="work">
+        <p class="work-lbl">予約したいお客様には</p>
+        <h4>「予約したい」を、<br>そのまま予約につなげる。</h4>
+        <p>LINEを開いて、リッチメニューから「ご予約」をタップ。予約ページへ進み、希望日時を選んで予約できます。</p>
+        <img src="assets/img/richmenu-reservation-800.jpg" alt="美容室のLINEリッチメニュー">
+        <figcaption>美容室さまからのご依頼で制作したLINEリッチメニューです。</figcaption>
+      </figure>
+      <figure class="work">
+        <p class="work-lbl">商品を買いたいお客様には</p>
+        <h4>「これ欲しい」を、<br>そのまま購入につなげる。</h4>
+        <p>LINEのリッチメニューから商品ページへ。Instagramなどで商品を知ってもらったあと、購入まで迷わず進めることを目指します。</p>
+        <img src="assets/img/richmenu-shop-800.jpg" alt="カフェのLINEリッチメニュー">
+        <figcaption>自分のお店で実際に運用しているLINEです。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="foot">
+    <span>みせつなぎ｜伊東市の店舗向け Web・LINE導線改善</span>
+    <span>3 / 4</span>
+  </div>
+</section>
+
+<section class="sheet">
+
+  <section class="sec" style="margin-top:0;">
+    <h2 class="sec-h"><span class="num">06</span>私自身も、伊東でお店を運営しています</h2>
+    <p class="sec-sub">作る側だけではなく、お店を運営する側でもあります。</p>
+
+    <div class="me">
+      <div>
+        <p class="txt">伊東市で<strong>愛犬とシェアできるスイーツカフェ</strong>を運営しています。自分のお店では、こちらを実際につくり、運用しています。</p>
+        <ul class="does">
+          <li>Webサイト</li><li>Instagram</li>
+          <li>LINE公式</li><li>LINEリッチメニュー</li>
+          <li>予約導線</li><li>商品購入導線</li>
+        </ul>
+        <p class="txt">だからこそ、「お店をやりながらWebのことまで考えるのは大変」「LINEを作ったけど、何をしたらいいかわからない」「予約までの流れをもっと簡単にしたい」といった、店舗側の悩みも理解できます。</p>
+        <p class="txt" style="font-size:9pt;">実際のお店：fortwocafe.my.canva.site/fortwocafe</p>
+      </div>
+      <div class="me-photos">
+        <img src="assets/img/cafe-joey-600.jpg" alt="カフェの店内">
+        <img src="assets/img/cafe-sweets-600.jpg" alt="カフェのスイーツ">
+        <img src="assets/img/cafe-plates-600.jpg" alt="シェアできるスイーツ">
+        <img src="assets/img/cafe-open-600.jpg" alt="オープン時の店内">
+      </div>
+    </div>
+
+    <p class="quote">「作って終わり」ではなく、<br>実際にお店で使うところまで考えて、一緒につくります。</p>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="num">07</span>こんな方におすすめです</h2>
+    <ul class="fit">
+      <li>Instagramはやっているけど、予約につながる導線が弱い</li>
+      <li>LINE公式をもっと活用したい</li>
+      <li>電話・DMでの予約対応を減らしたい</li>
+      <li>お客さんから同じ質問を何度も受けている</li>
+      <li>お店の情報をひとつにまとめたい</li>
+      <li>商品をネットでも販売したい</li>
+      <li>Webサイトを作りたいが、何から始めればいいかわからない</li>
+      <li>今あるInstagramやLINEをもっと活かしたい</li>
+    </ul>
+  </section>
+
+  <section class="sec">
+    <h2 class="sec-h"><span class="num">08</span>大切にしていること</h2>
+    <p class="sec-sub">必要なものだけ、一緒につくります。</p>
+    <p class="txt">ホームページが必要ないお店もあります。LINEだけ整えれば十分なお店もあります。逆に、予約や商品販売まで考えるなら、Webサイトをつくったほうがいい場合もあります。だから、<strong>「何を作るか」からではなく、「お客さんにどう動いてほしいか」から考えます。</strong></p>
+  </section>
+
+  <div class="contact">
+    <div>
+      <h3>「うちのお店なら、何を整えたらいい？」</h3>
+      <p>そんな相談からでも大丈夫です。ホームページを作るか決まっていなくても構いません。<br>
+      今あるInstagramやLINE、Googleマップなどを見ながら、一緒に考えます。</p>
+      <p class="url">sasahiro-web.github.io/misetsunagi</p>
+    </div>
+    <div class="qr-box">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37 37" class="qr" aria-hidden="true"><path class="qrline" stroke="#000" d="M2 2.5h7m6 0h1m2 0h1m1 0h1m2 0h2m3 0h7m-33 1h1m5 0h1m1 0h3m3 0h4m1 0h3m2 0h1m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m3 0h2m1 0h1m3 0h2m1 0h2m2 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m2 0h1m1 0h3m2 0h3m1 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m3 0h2m1 0h3m1 0h1m1 0h1m3 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m6 0h1m8 0h3m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h1m2 0h1m1 0h1m1 0h1m3 0h2m1 0h1m-22 1h1m1 0h4m1 0h1m1 0h1m1 0h1m3 0h2m1 0h1m4 0h3m1 0h2m1 0h1m-31 1h1m5 0h2m4 0h1m2 0h1m1 0h3m2 0h1m4 0h4m-31 1h2m1 0h3m6 0h3m1 0h2m1 0h4m1 0h1m2 0h5m-29 1h1m3 0h1m3 0h1m1 0h1m2 0h1m1 0h1m3 0h5m2 0h1m-31 1h3m3 0h2m1 0h1m1 0h1m3 0h1m1 0h4m2 0h1m2 0h2m3 0h1m-32 1h1m3 0h1m2 0h2m1 0h1m3 0h3m2 0h2m2 0h1m1 0h1m3 0h2m-31 1h1m1 0h1m1 0h5m1 0h6m1 0h4m1 0h1m3 0h1m2 0h2m-29 1h2m1 0h1m1 0h1m8 0h1m2 0h1m2 0h1m2 0h1m1 0h1m1 0h2m1 0h1m-32 1h3m1 0h3m1 0h1m1 0h1m1 0h2m1 0h2m1 0h2m1 0h8m-28 1h2m1 0h1m2 0h1m4 0h1m1 0h1m1 0h1m1 0h4m2 0h2m1 0h1m1 0h1m1 0h1m-32 1h2m2 0h2m1 0h1m1 0h2m1 0h1m2 0h1m1 0h2m3 0h1m3 0h1m1 0h2m1 0h1m-32 1h1m1 0h1m1 0h1m1 0h3m2 0h1m3 0h1m2 0h1m3 0h2m1 0h1m1 0h5m-30 1h1m1 0h3m2 0h5m2 0h3m4 0h1m2 0h1m1 0h1m-30 1h2m3 0h1m5 0h3m4 0h6m3 0h2m1 0h1m-31 1h1m1 0h1m3 0h3m3 0h2m1 0h2m5 0h2m2 0h1m2 0h1m1 0h2m-33 1h1m2 0h1m1 0h1m2 0h2m1 0h1m1 0h1m1 0h1m2 0h1m5 0h3m2 0h4m-33 1h3m2 0h3m1 0h4m2 0h2m3 0h1m1 0h8m1 0h1m-24 1h1m1 0h1m2 0h1m2 0h3m4 0h2m3 0h1m1 0h1m-31 1h7m2 0h1m1 0h5m1 0h1m1 0h6m1 0h1m1 0h1m1 0h1m-31 1h1m5 0h1m1 0h3m6 0h1m1 0h1m3 0h2m3 0h5m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h2m8 0h1m1 0h7m-29 1h1m1 0h3m1 0h1m1 0h2m2 0h1m3 0h7m1 0h2m1 0h1m4 0h1m-33 1h1m1 0h3m1 0h1m3 0h3m6 0h1m1 0h1m1 0h3m1 0h3m1 0h2m-33 1h1m5 0h1m1 0h2m1 0h1m1 0h2m3 0h1m3 0h2m1 0h1m1 0h6m-33 1h7m3 0h1m1 0h1m1 0h1m4 0h2m2 0h2m2 0h2"/></svg>
+      <p class="qr-cap">読み取ると<br>相談フォームへ</p>
+    </div>
+  </div>
+
+  <div class="foot">
+    <span>みせつなぎ｜運営：佐々木ひろこ</span>
+    <span>4 / 4</span>
+  </div>
+</section>
+
+</body>
+</html>
