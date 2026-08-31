@@ -752,6 +752,11 @@ input[aria-invalid="true"] { border-color: #c0523a; background: #fdf4f1; }
 }
 .footer-tagline { font-size: 13.5px; line-height: 1.8; color: #a8b5bd; }
 
+.footer-owner {
+  font-size: 13.5px; color: #cfd8de;
+  margin-top: 14px;
+}
+
 .footer-cols { display: grid; gap: 26px; }
 .footer-head {
   font-size: 12px; font-weight: 700; letter-spacing: .08em;
